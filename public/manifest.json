@@ -1,0 +1,39 @@
+{
+  "name": "ShivShakti — Billing & Inventory",
+  "short_name": "Shivshakti enterprises",
+  "description": "Offline-first billing and inventory management for food distribution businesses.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5EFE0",
+  "theme_color": "#6B2A2E",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Sales Bill",
+      "short_name": "Sales Bill",
+      "description": "Create a new customer tax invoice",
+      "url": "/?page=sales",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "New Purchase Bill",
+      "short_name": "Purchase Bill",
+      "description": "Record a new supplier invoice",
+      "url": "/?page=purchase",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Stock Maintenance",
+      "short_name": "Stock",
+      "description": "View live inventory",
+      "url": "/?page=stock",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
